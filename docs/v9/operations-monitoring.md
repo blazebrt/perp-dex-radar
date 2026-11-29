@@ -54,3 +54,8 @@ F4 next work is production integration and qualification: authenticated source t
 ## 2026-11-29: prospective retention implementation
 
 Transport and recovery are now implemented in v9/prospective_retention.py; see prospective-retention.md. Verified event prefixes extend the existing history branch without force, unrelated writers are preserved, conflicting histories stop, and recovery creates only a new database. Temporary local Git tests cover retries and recovery. Production is not activated: the caller must restore the latest retained state, remotely retain authorization before entry and confirm retention before presenting records. Hosted interruption/resource qualification, source timing/identity, book risk/cost treatment and page integration still precede F4 completion. The ten-core-item count is unchanged.
+
+
+## 2026-11-29: remote-confirming caller implementation
+
+v9/prospective_runner.py now joins current remote recovery, one-event application and verified publication in an exclusive retained attempt. It refuses entry from local-only authorization and emits acceptance only after the exact event and local prefix are verified at the remote receipt commit. Safe retries, failed-report recovery and stale remote state are tested with local remotes; see prospective-runner.md. No workflow is activated. Next integration work is a source/clock/instrument adapter that obtains quotes after confirmed authorization, followed by hosted caller qualification, diagnostic retention, book risk/cost treatment and separate page integration. The ten-core-item count remains unchanged.
